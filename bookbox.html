@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BookBox voor Mac</title>
+<meta name="description" content="BookBox geeft je MacBook meer bas: een bluetooth-speaker speelt mee als subwoofer, gelijk met je MacBook.">
+<meta property="og:title" content="BookBox voor Mac">
+<meta property="og:description" content="BookBox geeft je MacBook meer bas: een bluetooth-speaker speelt mee als subwoofer, gelijk met je MacBook.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://sherrysideburns.github.io/img/bookbox.png">
+<link rel="icon" href="img/bookbox.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#inhoud">Naar de inhoud</a>
+<header class="top"><div class="in"><a class="brand" href="./">SherrySideBurns</a><nav aria-label="Hoofdmenu"><a href="trackpadtool.html">TrackpadTool</a><a href="bookbox.html" aria-current=page>BookBox</a><a href="installeren.html">Installeren</a><a href="https://github.com/sherrysideburns">GitHub</a></nav></div></header>
+<main id="inhoud">
+
+<section class="band hero colour violet"><div class="in">
+<div class="stackv"><div class="name"><img src="img/bookbox.png" alt="" width="64" height="64"><h1>BookBox</h1></div>
+<p class="lead">Meer bas uit je MacBook. Een bluetooth-speaker speelt mee als subwoofer, terwijl je MacBook de rest doet.</p>
+<p><strong>BookBox is nog in ontwikkeling.</strong> De app draait al op de Mac van de maker. Je kunt hem hier downloaden zodra versie 0.1.0 klaar is.</p>
+<div class="row"><a class="btn line" href="installeren.html#bookbox">Zo gaat installeren straks</a></div>
+<p class="fine">Mac met Apple-chip (M1 of nieuwer) · macOS 13 of nieuwer</p></div>
+<div><svg style="width:100%;height:auto;display:block;border-radius:24px" viewBox="24 60 616 300" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Een MacBook met een losse speaker ernaast die de bas speelt">
+<path fill="#33219a" d="M0 0h640v390H0z"/><path fill="#291a80" d="M0 318h640v72H0z"/>
+<g fill="none" stroke="#a996ff" stroke-width="9" stroke-linecap="round"><path opacity=".75" d="M596 120q34 78 0 156"/><path opacity=".45" d="M622 92q48 106 0 212"/><path opacity=".75" d="M414 132q-30 66 0 132"/></g>
+<path fill="#1c115e" d="M44 326h390l22 14H60zM448 326h142l24 14H470z"/>
+<rect x="84" y="104" width="292" height="196" rx="16" fill="#14171f"/><rect x="95" y="115" width="270" height="174" rx="8" fill="#6d57e6"/><path fill="#8d7af2" d="M95 236q68-52 135-14t135-20v79a8 8 0 0 1-8 8H103a8 8 0 0 1-8-8z"/>
+<path fill="#d5d9e4" d="M46 300h368v10q0 17-18 17H64q-18 0-18-17z"/><path fill="#9aa1b4" d="M46 312h368q-2 15-18 15H64q-16 0-18-15z"/><rect x="194" y="300" width="72" height="8" rx="4" fill="#8a91a5"/>
+<rect x="440" y="82" width="146" height="245" rx="26" fill="#f3f1ff"/><path fill="#cfc8f3" d="M548 82h12a26 26 0 0 1 26 26v193a26 26 0 0 1-26 26h-12z"/>
+<circle cx="504" cy="238" r="54" fill="#241870"/><circle cx="504" cy="238" r="40" fill="#4a34c4"/><circle cx="504" cy="238" r="17" fill="#241870"/><path d="M476 218a35 35 0 0 1 28-16" fill="none" stroke="#a996ff" stroke-width="5" stroke-linecap="round"/>
+<circle cx="504" cy="134" r="26" fill="#241870"/><circle cx="504" cy="134" r="11" fill="#4a34c4"/></svg></div></div></section>
+<section class="band"><div class="in"><div class="stackv" style="margin-bottom:32px"><h2>Jij kiest waar de bas begint</h2>
+<p>Onder de grens die je instelt, de crossover, speelt de losse speaker mee. Met Mac bass aan houdt je MacBook ook zijn eigen lage tonen. Zet je dat uit, dan gaat de diepste bas alleen naar de speaker.</p></div>
+<div class="xo" id="xo"><div class="key"><span><i style="background:#614fbd"></i>Losse speaker</span><span><i style="background:#ffd95f"></i>MacBook</span></div><svg viewBox="0 20 900 244" preserveAspectRatio="none" role="img" aria-label="Grafiek van welke tonen de speaker en de MacBook spelen">
+<path id="xm" fill="#ffd23f" opacity=".75"/><path id="xs" fill="#3d29ae" opacity=".82"/>
+<path d="M0 262h900" stroke="#c9cede" stroke-width="2"/><path id="xl" stroke="#14171f" stroke-width="2.5" stroke-dasharray="5 6" vector-effect="non-scaling-stroke"/>
+</svg>
+<div class="ax"><span>20 Hz, laag</span><span>2000 Hz, hoger</span></div>
+<div class="ctl"><label for="hz">Crossover <input id="hz" type="range" min="40" max="250" step="10" value="100"><output id="hzo" for="hz">100 Hz</output></label>
+<label for="mb"><input id="mb" type="checkbox" checked> Mac bass</label></div>
+<p class="said" id="xt" aria-live="polite"></p></div></div></section>
+<section class="band soft"><div class="in"><h2>Wat er nu al werkt</h2><div class="list plain duo2">
+<div><h3>Gelijk met één klik</h3><p>Bluetooth loopt altijd wat achter. Auto speelt twee korte tonen, luistert ongeveer vier seconden mee en zet beide speakers gelijk.</p></div>
+<div><h3>Beeld en geluid samen</h3><p>BookBox vertelt macOS hoe laat het geluid is, zodat een videospeler het beeld kan aanpassen. Dit wordt nog getest in Safari en Chrome.</p></div>
+<div><h3>Je gewone volumeknoppen</h3><p>De toetsen op je MacBook werken zoals altijd. De losse speaker gaat even hard mee.</p></div>
+<div><h3>Bas zo stevig als je wilt</h3><p>Zet de bas harder of zachter vanuit de menubalk. Een begrenzer voorkomt dat het geluid overstuurt.</p></div>
+</div></div></section>
+<section class="band"><div class="in two">
+<div class="stackv"><h2>Wat er nog komt</h2><dl>
+<div><dt>Eerste versie</dt><dd>Een welkomstvenster dat je door de installatie helpt, en een eenvoudige regelaar voor bas en hoge tonen.</dd></div>
+<div><dt>Daarna</dt><dd>Een uitgebreide equalizer voor wie alles zelf wil afstellen.</dd></div>
+<div><dt>Later</dt><dd>Profielen voor de MacBook Air.</dd></div></dl></div>
+<div class="stackv"><h2>Je geluid blijft van jou</h2>
+<p>BookBox werkt helemaal op je Mac en verstuurt niets. Het geluid gaat direct door naar je speakers en wordt nooit opgenomen of bewaard.</p>
+<p>Alleen Auto gebruikt de microfoon, een paar tellen lang, en alleen als jij erop klikt.</p></div></div></section>
+</main>
+<footer><div class="in"><span>© 2026 SherrySideBurns</span><a href="installeren.html">Installeren</a><a href="https://github.com/sherrysideburns/TrackpadTool/issues">Probleem melden</a><a href="https://github.com/sherrysideburns">GitHub</a></div></footer>
+<script src="site.js"></script>
+<script>
+{
+  const X = f => Math.log(f / 20) / Math.log(100) * 900, $ = id => document.getElementById(id);
+  const area = gain => {
+    let d = 'M0 262';
+    for (let i = 0; i <= 120; i++) { const f = 20 * 100 ** (i / 120); d += `L${X(f).toFixed(1)} ${(262 - 215 * gain(f)).toFixed(1)}`; }
+    return d + 'L900 262Z';
+  };
+  const draw = () => {
+    const hz = +$('hz').value, mac = $('mb').checked;
+    $('hzo').textContent = hz + ' Hz';
+    $('xs').setAttribute('d', area(f => .92 / (1 + (f / hz) ** 4)));
+    $('xm').setAttribute('d', area(f => mac ? 1 / (1 + (65 / f) ** 4) : 1 / (1 + (hz / f) ** 4)));
+    $('xl').setAttribute('d', `M${X(hz)} 20V262`);
+    $('xt').textContent = (mac ? `Onder ${hz} Hz spelen de speaker en je MacBook samen.` : `Onder ${hz} Hz speelt alleen de speaker, daarboven je MacBook.`) + ' De grafiek is een schets, geen meting.';
+  };
+  $('hz').addEventListener('input', draw); $('mb').addEventListener('change', draw); draw();
+}
+</script>
+</body>
+</html>
